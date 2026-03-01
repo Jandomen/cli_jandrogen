@@ -1,0 +1,26 @@
+{
+  "name": "jandrogen-cli",
+  "version": "1.0.0",
+  "description": "CLI de JANDROGEN para gestionar productos desde terminal",
+  "main": "src/index.js",
+  "bin": {
+    "jandrogen": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node init && node src/index.js"
+  },
+  "keywords": [
+    "jandrogen",
+    "cli",
+    "ecommerce"
+  ],
+  "author": "JANDROGEN",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "dotenv": "^16.3.1",
+    "inquirer": "^8.2.5"
+  }
+}
